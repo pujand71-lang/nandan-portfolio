@@ -1,36 +1,120 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🌐 Nandan Portfolio Website
 
-## Getting Started
+Welcome to my personal **developer portfolio website** built with **Next.js**.
+This project showcases my skills, projects, and contact information in a modern, responsive interface designed for recruiters and collaborators.
 
-First, run the development server:
+🔗 **Live Portfolio:**
+👉 https://nandanportfolio2.netlify.app/
+
+---
+
+## 🚀 About the Project
+
+This portfolio website represents my work, technical skills, and development journey. It is designed with performance, responsiveness, and clean UI/UX principles in mind.
+
+Visitors can:
+
+* Explore my featured projects
+* Learn about my technical skills
+* View my background
+* Contact me easily
+
+---
+
+## 🛠️ Built With
+
+* Next.js
+* TypeScript
+* React
+* CSS / Tailwind (edit if needed)
+* Netlify (Deployment)
+
+---
+
+## ✨ Features
+
+✅ Fully responsive design
+✅ Fast performance with Next.js
+✅ Modern UI layout
+✅ Project showcase section
+✅ Contact section
+✅ Optimized fonts using `next/font`
+✅ Deployed online with Netlify
+
+---
+
+## 📂 Project Structure
+
+```bash
+app/
+components/
+public/
+styles/
+```
+
+Main page entry:
+
+```
+app/page.tsx
+```
+
+---
+
+## ⚙️ Getting Started (Run Locally)
+
+Clone the repository:
+
+```bash
+git clone https://github.com/pujand71-lang/nandan-portfolio.git
+```
+
+Move into project folder:
+
+```bash
+cd nandan-portfolio
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open in browser:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🌍 Live Deployment
 
-To learn more about Next.js, take a look at the following resources:
+This portfolio is deployed using **Netlify**
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Visit here:
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+👉 https://nandanportfolio2.netlify.app/
 
-## Deploy on Vercel
+---
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 📸 Future Improvements
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+* Add blog section
+* Add animations with Framer Motion
+* Add dark/light theme toggle
+* Improve accessibility score
+
+---
+
+## 👨‍💻 Author
+
+**Nandan**
+
+If you like this project, feel free to ⭐ the repository and connect with me!
